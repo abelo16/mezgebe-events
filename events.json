@@ -18,7 +18,7 @@
     {"title": "በዓለ ልደት (ገና)", "type": "holiday"}
   ],
   "ታህሳስ 29": [
-    {"title": "ልደት ልዩ ጉባዬ", "type": "personal", "time": "01:00 pM"}
+    {"title": "ልደት ልዩ ጉባዬ", "type": "personal", "time": "01:00 PM"}
      ],
   "ጥር 11": [
     {"title": "በዓለ ጥምቀት", "type": "holiday"}
@@ -27,7 +27,7 @@
     {"title": "ጾመ ነነዌ", "type": "holiday"}
   ],
    "የካቲት 21": [
-    {"title": "ማይኪራኽ", "type": "personal", "time": "11:00 pM"}
+    {"title": "ማይኪራኽ", "type": "personal", "time": "11:00 PM"}
      ],
   "የካቲት 29": [
     {"title": "ዐቢይ ጾም (ሁዳዴ) ", "type": "holiday"}
@@ -36,7 +36,7 @@
     {"title": "ደብረ ዘይት ", "type": "holiday"}
   ],
    "ሚያዝያ 3": [
-    {"title": "የበገና ምሽት", "type": "personal", "time": "05:00 pM"}
+    {"title": "የበገና ምሽት", "type": "personal", "time": "05:00 PM"}
      ],
     "ሚያዝያ 17": [
     {"title": "ሆሳዕና ", "type": "holiday"}
@@ -72,12 +72,12 @@
     {"title": "የእመቤታችን ዕርገት ", "type": "holiday"}
   ],
   "ግንቦት 8": [
-    {"title": "የበገና ምሽት", "type": "personal", "time": "05:00 pM"}
+    {"title": "የበገና ምሽት", "type": "personal", "time": "05:00 PM"}
      ],
   "ስኔ 20": [
-    {"title": "ገቢ ማስገኛ ድራማ", "type": "personal", "time": "05:00 pM"}
+    {"title": "ገቢ ማስገኛ ድራማ", "type": "personal", "time": "05:00 PM"}
      ],
   "ነሀሴ 23": [
-    {"title": "ማይኪራኽ", "type": "personal", "time": "05:00 pM"}
+    {"title": "ማይኪራኽ", "type": "personal", "time": "05:00 PM"}
      ]
 }
